@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "350195883905",
+    "project_id": "centraloja-a96f8",
+    "storage_bucket": "centraloja-a96f8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:350195883905:android:f9af4ad81a6f8995aed280",
+        "android_client_info": {
+          "package_name": "com.example.centraloja"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvLjMSfrf3YKBtXbW5NCn4KdVI0VyncLU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
